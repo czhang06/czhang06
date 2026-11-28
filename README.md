@@ -22,7 +22,7 @@ Every number below links to the eval or benchmark it comes from.
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/czhang06/reposcout#evaluation"><img src="assets/reposcout.svg" width="100%" alt="RepoScout: agent cites the right file in 95% of questions vs 82% for RAG; MRR@10 0.50 to 0.61"/></a></td>
+<td width="50%"><a href="https://czhang06.github.io/reposcout/"><img src="assets/reposcout.svg" width="100%" alt="RepoScout: agent cites the right file in 95% of questions vs 82% for RAG; MRR@10 0.50 to 0.61"/></a></td>
 <td width="50%"><a href="https://github.com/czhang06/propscout#results-predicting-the-stat"><img src="assets/propscout.svg" width="100%" alt="PropScout: 80% intervals cover 79-80% of outcomes; beats baseline on 7 of 7 stats"/></a></td>
 </tr>
 <tr>
@@ -31,7 +31,7 @@ Every number below links to the eval or benchmark it comes from.
 </tr>
 </table>
 
-<sub>Also: <a href="https://github.com/czhang06/deep-space">Deep Space</a>, an Electron tray app with a sandboxed renderer, strict CSP and SHA-512-verified auto-updates · <a href="https://learnio-v2.vercel.app">LearnIO live demo</a></sub>
+<sub>Also: <a href="https://github.com/czhang06/deep-space">Deep Space</a>, an Electron tray app with a sandboxed renderer, strict CSP and SHA-512-verified auto-updates · <a href="https://czhang06.github.io/reposcout/">RepoScout eval dashboard</a> · <a href="https://learnio-v2.vercel.app">LearnIO live demo</a></sub>
 
 <p>
 <a href="https://czhang06.github.io"><img src="https://img.shields.io/badge/website-czhang06.github.io-0b0f14?style=flat-square"/></a>
