@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="294" viewBox="0 0 900 294" role="img">
+<style>
+ .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace} .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+ @keyframes blink{0%,50%{opacity:1}50.01%,100%{opacity:0}}
+ @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+ @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+ @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+ .cur{animation:blink 1.1s steps(1) infinite}
+ .rise{opacity:0;animation:rise .6s ease-out forwards}
+ .bar{transform-box:fill-box;transform-origin:left;animation:grow 1s ease-out forwards}
+ .dot{animation:pulse 1.6s ease-in-out infinite}
+ @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+ 
+</style>
+<rect x=".5" y=".5" width="899" height="293" rx="12" fill="#0b0f14" stroke="#223042"/>
+<text x="28" y="40" class="m" font-size="13" fill="#3fb950" font-weight="400" text-anchor="start" letter-spacing="2">&gt; NOW BUILDING</text>
+<text x="872" y="40" class="m" font-size="11" fill="#4b5563" font-weight="400" text-anchor="end" >as of 2026-11-28</text>
+<rect x="20" y="64" width="860" height="98" rx="8" fill="#111821" stroke="#223042"/>
+<circle class="dot" cx="40" cy="88" r="5" fill="#3fb950"/>
+<text x="54" y="93" class="s" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="start" >PropScout</text>
+<rect x="154.39999999999998" y="78" width="44.4" height="20" rx="10" fill="none" stroke="#3fb950"/>
+<text x="161.39999999999998" y="92" class="m" font-size="10" fill="#3fb950" font-weight="400" text-anchor="start" letter-spacing="1">LIVE</text>
+<text x="54" y="114" class="s" font-size="13" fill="#8b949e" font-weight="400" text-anchor="start" >Paper-betting agent placing Kelly-sized bets on NBA props every day</text>
+<text x="54" y="144" class="m" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="start" >80.8k</text>
+<text x="114.5" y="144" class="s" font-size="12" fill="#8b949e" font-weight="400" text-anchor="start" >prop lines logged</text>
+<text x="255.3" y="144" class="m" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="start" >147k</text>
+<text x="305.3" y="144" class="s" font-size="12" fill="#8b949e" font-weight="400" text-anchor="start" >player-games</text>
+<text x="414.1" y="144" class="m" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="start" >10</text>
+<text x="443.1" y="144" class="s" font-size="12" fill="#8b949e" font-weight="400" text-anchor="start" >paper bets so far</text>
+<text x="583.9000000000001" y="144" class="m" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="start" >~300</text>
+<text x="633.9000000000001" y="144" class="s" font-size="12" fill="#8b949e" font-weight="400" text-anchor="start" >bets before I judge it</text>
+<rect x="20" y="176" width="860" height="98" rx="8" fill="#111821" stroke="#223042"/>
+<circle class="" cx="40" cy="200" r="5" fill="#e3b341"/>
+<text x="54" y="205" class="s" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="start" >Apache DataFusion</text>
+<rect x="231.2" y="190" width="82.39999999999999" height="20" rx="10" fill="none" stroke="#e3b341"/>
+<text x="238.2" y="204" class="m" font-size="10" fill="#e3b341" font-weight="400" text-anchor="start" letter-spacing="1">IN REVIEW</text>
+<text x="54" y="226" class="s" font-size="13" fill="#8b949e" font-weight="400" text-anchor="start" >Planner fix: ORDER BY on an alias sorted by the wrong column</text>
+<text x="54" y="256" class="m" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="start" >+245</text>
+<text x="104.0" y="256" class="s" font-size="12" fill="#8b949e" font-weight="400" text-anchor="start" >lines of Rust + tests</text>
+<text x="270.4" y="256" class="m" font-size="17" fill="#e6edf3" font-weight="700" text-anchor="start" >1</text>
+<text x="288.9" y="256" class="s" font-size="12" fill="#8b949e" font-weight="400" text-anchor="start" >follow-up bug filed</text>
+</svg>

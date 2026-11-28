@@ -1,0 +1,170 @@
+{
+  "name": "Charles Zhang",
+  "tagline": "CS + Statistics @ UBC · backend & data systems · I measure whether things work",
+  "now": {
+    "updated": "2026-11-28",
+    "items": [
+      {
+        "title": "PropScout",
+        "status": "LIVE",
+        "line": "Paper-betting agent placing Kelly-sized bets on NBA props every day",
+        "stats": [
+          [
+            "80.8k",
+            "prop lines logged"
+          ],
+          [
+            "147k",
+            "player-games"
+          ],
+          [
+            "10",
+            "paper bets so far"
+          ],
+          [
+            "~300",
+            "bets before I judge it"
+          ]
+        ]
+      },
+      {
+        "title": "Apache DataFusion",
+        "status": "IN REVIEW",
+        "line": "Planner fix: ORDER BY on an alias sorted by the wrong column",
+        "stats": [
+          [
+            "+245",
+            "lines of Rust + tests"
+          ],
+          [
+            "1",
+            "follow-up bug filed"
+          ]
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "reposcout",
+      "name": "RepoScout",
+      "stack": [
+        "LangGraph",
+        "RAG",
+        "FastAPI"
+      ],
+      "blurb": "Agent that answers questions about Airflow with file:line citations",
+      "compare": {
+        "label": "Cites a file the real fix changed",
+        "before": [
+          "single-shot RAG",
+          82
+        ],
+        "after": [
+          "agent",
+          95
+        ],
+        "unit": "%"
+      },
+      "metric": [
+        "MRR@10 0.50 → 0.61",
+        "hybrid search vs vector-only, 82 real bugs"
+      ]
+    },
+    {
+      "slug": "propscout",
+      "name": "PropScout",
+      "stack": [
+        "LightGBM",
+        "DuckDB",
+        "Kubernetes"
+      ],
+      "blurb": "Full stat distributions for NBA players + a paper-betting agent",
+      "compare": {
+        "label": "80% prediction intervals: actual coverage",
+        "before": [
+          "target",
+          80
+        ],
+        "after": [
+          "measured",
+          79.5
+        ],
+        "unit": "%"
+      },
+      "metric": [
+        "7 / 7 stats",
+        "beat a recent-average baseline (95% CIs exclude 0)"
+      ]
+    },
+    {
+      "slug": "learnio",
+      "name": "LearnIO",
+      "stack": [
+        "FastAPI",
+        "PostgreSQL",
+        "k6"
+      ],
+      "blurb": "Practice-exam generator, load-tested on 500k questions",
+      "compare": {
+        "label": "Median listing latency",
+        "before": [
+          "before",
+          811
+        ],
+        "after": [
+          "after",
+          248
+        ],
+        "unit": " ms"
+      },
+      "metric": [
+        "3.4x throughput",
+        "reproducible k6 benchmarks, see BENCHMARKS.md"
+      ]
+    },
+    {
+      "slug": "filing-alpha",
+      "name": "filing-alpha",
+      "stack": [
+        "Event study",
+        "Statistics"
+      ],
+      "blurb": "Do SEC 8-K filings move prices, and can text sentiment predict which way?",
+      "compare": {
+        "label": "Event-day return variance (earnings 8-Ks)",
+        "before": [
+          "normal day",
+          1
+        ],
+        "after": [
+          "filing day",
+          14
+        ],
+        "unit": "x"
+      },
+      "metric": [
+        "1,615 filings",
+        "sentiment: no predictable direction, reported honestly"
+      ]
+    }
+  ],
+  "oss_projects": {
+    "apache/datafusion": "Apache DataFusion",
+    "apache/airflow": "Apache Airflow"
+  },
+  "oss_notes": {
+    "apache/datafusion#27802": {
+      "lang": "Rust",
+      "summary": "`ORDER BY` on a SELECT alias sorted by the wrong column when the alias reused an input column name (follow-up: [#27814](https://github.com/apache/datafusion/issues/27814))"
+    },
+    "apache/airflow#76970": {
+      "lang": "Python",
+      "summary": "N+1 queries for pending human-in-the-loop actions in the UI Dags endpoint → one eager-loaded query"
+    },
+    "apache/airflow#76572": {
+      "lang": "Python",
+      "summary": "N+1 note loads when reloading task instances for API responses → one eager-loaded query"
+    }
+  }
+}

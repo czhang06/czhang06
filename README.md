@@ -1,0 +1,39 @@
+<img src="assets/banner.svg" width="100%" alt="Charles Zhang: CS + Statistics at UBC, backend and data systems"/>
+
+<img src="assets/stats.svg" width="100%" alt="GitHub stats, updated daily"/>
+
+<img src="assets/now.svg" width="100%" alt="Now building: PropScout (live paper-betting agent) and an Apache DataFusion planner fix"/>
+
+### Open source
+
+Pull requests I've opened on other people's projects. This list rebuilds itself daily from GitHub.
+
+<!-- oss:start -->
+| Project | What I fixed | Status |
+|---|---|---|
+| **Apache DataFusion** · Rust | `ORDER BY` on a SELECT alias sorted by the wrong column when the alias reused an input column name (follow-up: [#27814](https://github.com/apache/datafusion/issues/27814)) · [#27802](https://github.com/apache/datafusion/pull/27802) | 🟡 in review |
+| **Apache Airflow** · Python | N+1 queries for pending human-in-the-loop actions in the UI Dags endpoint → one eager-loaded query · [#76970](https://github.com/apache/airflow/pull/76970) | 🟡 in review |
+| **Apache Airflow** · Python | N+1 note loads when reloading task instances for API responses → one eager-loaded query · [#76572](https://github.com/apache/airflow/pull/76572) | 🟡 in review |
+<!-- oss:end -->
+
+### Projects
+
+Every number below links to the eval or benchmark it comes from.
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/czhang06/reposcout#evaluation"><img src="assets/reposcout.svg" width="100%" alt="RepoScout: agent cites the right file in 95% of questions vs 82% for RAG; MRR@10 0.50 to 0.61"/></a></td>
+<td width="50%"><a href="https://github.com/czhang06/propscout#results-predicting-the-stat"><img src="assets/propscout.svg" width="100%" alt="PropScout: 80% intervals cover 79-80% of outcomes; beats baseline on 7 of 7 stats"/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/czhang06/learnio-v2/blob/main/BENCHMARKS.md"><img src="assets/learnio.svg" width="100%" alt="LearnIO: median latency 811 ms to 248 ms; 3.4x throughput on 500k questions"/></a></td>
+<td width="50%"><a href="https://github.com/czhang06/filing-alpha"><img src="assets/filing-alpha.svg" width="100%" alt="filing-alpha: 1,615 8-K filings; 14x event-day variance; sentiment did not predict direction"/></a></td>
+</tr>
+</table>
+
+<sub>Also: <a href="https://github.com/czhang06/deep-space">Deep Space</a>, an Electron tray app with a sandboxed renderer, strict CSP and SHA-512-verified auto-updates · <a href="https://learnio-v2.vercel.app">LearnIO live demo</a></sub>
+
+<p>
+<a href="https://czhang06.github.io"><img src="https://img.shields.io/badge/website-czhang06.github.io-0b0f14?style=flat-square"/></a>
+<a href="https://www.linkedin.com/in/charles-zhang-cz0615"><img src="https://img.shields.io/badge/LinkedIn-charles--zhang-0b0f14?style=flat-square&logo=linkedin"/></a>
+</p>
