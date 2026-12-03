@@ -4,8 +4,8 @@
   "project": "Apache DataFusion",
   "number": 27802,
   "url": "https://github.com/apache/datafusion/pull/27802",
-  "status": "open",
-  "date": "2026-11-27",
+  "status": "merged",
+  "date": "2026-12-02",
   "title": "`ORDER BY` on a SELECT alias sorted by the wrong column when the alias reused an input column name (follow-up: [#27814](https://github.com/apache/datafusion/issues/27814))",
   "lang": "Rust"
  },
