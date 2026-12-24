@@ -16,7 +16,7 @@ USER = "czhang06"
 
 BG, PANEL, BORDER = "#0b0f14", "#111821", "#223042"
 TEXT, MUTED, DIM = "#e6edf3", "#8b949e", "#4b5563"
-GREEN, AMBER, BLUE, RED = "#3fb950", "#e3b341", "#58a6ff", "#f778ba"
+GREEN, AMBER, BLUE, RED, PURPLE = "#3fb950", "#e3b341", "#58a6ff", "#f778ba", "#a371f7"
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace"
 LS15 = 'letter-spacing="1.5"'
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
@@ -125,11 +125,11 @@ def now_card(d):
     items = d["now"]["items"]
     w, h = 900, 70 + 112 * len(items)
     body = [t(28, 40, "> NOW BUILDING", 13, GREEN, extra='letter-spacing="2"'),
-            t(w - 28, 40, f"as of {d['now']['updated']}", 11, DIM, anchor="end")]
+            t(w - 28, 40, f"stats as of {d['now']['updated']}", 11, DIM, anchor="end")]
     y = 64
     for it in items:
         live = it["status"] == "LIVE"
-        col = GREEN if live else AMBER
+        col = {"LIVE": GREEN, "MERGED": PURPLE}.get(it["status"], AMBER)
         body.append(f'<rect x="20" y="{y}" width="{w - 40}" height="98" rx="8" fill="{PANEL}" stroke="{BORDER}"/>')
         body.append(f'<circle class="{"dot" if live else ""}" cx="40" cy="{y + 24}" r="5" fill="{col}"/>')
         body.append(t(54, y + 29, it["title"], 17, TEXT, "s", 700))
@@ -147,20 +147,12 @@ def now_card(d):
     return svg(w, h, "\n".join(body))
 
 
-def project_card(p):
-    w, h = 440, 230
-    cmp_ = p["compare"]
+def compare_rows(cmp_):
+    """Before/after bars, for projects with a benchmark."""
     (bl, bv), (al, av) = cmp_["before"], cmp_["after"]
     top = max(bv, av)
     bw = lambda v: max(6, 230 * v / top)
-    body = [t(22, 38, p["name"], 19, TEXT, "s", 700)]
-    x = 22
-    for s in p["stack"]:
-        sw = len(s) * 6.6 + 16
-        body.append(f'<rect x="{x}" y="50" width="{sw}" height="20" rx="10" fill="{PANEL}" stroke="{BORDER}"/>')
-        body.append(t(x + 8, 64, s, 10.5, MUTED))
-        x += sw + 6
-    body.append(t(22, 92, p["blurb"], 12, MUTED, "s"))
+    body = []
     body.append(t(22, 120, cmp_["label"].upper(), 9.5, DIM, extra='letter-spacing="1.2"'))
     for i, (lab, v, col) in enumerate([(bl, bv, DIM), (al, av, GREEN)]):
         yy = 132 + i * 24
@@ -169,6 +161,30 @@ def project_card(p):
                     f'width="{bw(v):.1f}" height="13" rx="3" fill="{col}"/>')
         num = f"{v:g}{cmp_['unit']}"
         body.append(t(130 + bw(v) + 8, yy + 13, num, 11.5, TEXT if i else MUTED, weight=700 if i else 400))
+    return body
+
+
+def point_rows(points):
+    """Up to three short facts, for projects without a benchmark."""
+    body = []
+    for i, s in enumerate(points):
+        y = 122 + i * 24
+        body.append(f'<rect x="22" y="{y - 8}" width="7" height="7" rx="2" fill="{GREEN}"/>')
+        body.append(t(38, y, s, 12.5, TEXT, "s"))
+    return body
+
+
+def project_card(p):
+    w, h = 440, 230
+    body = [t(22, 38, p["name"], 19, TEXT, "s", 700)]
+    x = 22
+    for s in p["stack"]:
+        sw = len(s) * 6.6 + 16
+        body.append(f'<rect x="{x}" y="50" width="{sw}" height="20" rx="10" fill="{PANEL}" stroke="{BORDER}"/>')
+        body.append(t(x + 8, 64, s, 10.5, MUTED))
+        x += sw + 6
+    body.append(t(22, 92, p["blurb"], 12, MUTED, "s"))
+    body += compare_rows(p["compare"]) if "compare" in p else point_rows(p["points"])
     body.append(f'<line x1="22" y1="190" x2="{w - 22}" y2="190" stroke="{BORDER}"/>')
     body.append(t(22, 214, p["metric"][0], 14, AMBER, weight=700))
     body.append(t(22 + len(p["metric"][0]) * 8.6 + 10, 214, p["metric"][1], 10.5, MUTED, "s"))
@@ -203,13 +219,23 @@ def open_source(d):
     return prs
 
 
-def readme_oss(prs):
-    icon = {"merged": "🟣 merged", "open": "🟡 in review"}
+def oss_table(prs):
     rows = ["| Project | What I fixed | Status |", "|---|---|---|"]
+    icon = {"merged": "🟣 merged", "open": "🟡 in review"}
     for p in prs:
-        name = p["project"]
         lang = f" · {p['lang']}" if p["lang"] else ""
-        rows.append(f"| **{name}**{lang} | {p['title']} · [#{p['number']}]({p['url']}) | {icon[p['status']]} |")
+        rows.append(f"| **{p['project']}**{lang} | {p['title']} · [#{p['number']}]({p['url']}) | {icon[p['status']]} |")
+    return rows
+
+
+def readme_oss(prs):
+    """Merged PRs in the open; PRs still in review behind a click-to-expand section."""
+    merged = [p for p in prs if p["status"] == "merged"]
+    waiting = [p for p in prs if p["status"] == "open"]
+    rows = oss_table(merged) if merged else []
+    if waiting:
+        # GitHub needs the blank lines to render a markdown table inside <details>
+        rows += ["", "<details>", f"<summary>In review ({len(waiting)})</summary>", "", *oss_table(waiting), "", "</details>"]
     readme = ROOT / "README.md"
     s = readme.read_text(encoding="utf-8")
     a, b = "<!-- oss:start -->", "<!-- oss:end -->"

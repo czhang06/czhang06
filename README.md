@@ -2,7 +2,7 @@
 
 <img src="assets/stats.svg" width="100%" alt="GitHub stats, updated daily"/>
 
-<img src="assets/now.svg" width="100%" alt="Now building: PropScout (live paper-betting agent) and an Apache DataFusion planner fix"/>
+<img src="assets/now.svg" width="100%" alt="Now building: PropScout (live paper-betting agent) and an Apache DataFusion planner fix (merged)"/>
 
 ### Open source
 
@@ -12,13 +12,21 @@ Pull requests I've opened on other people's projects. This list rebuilds itself 
 | Project | What I fixed | Status |
 |---|---|---|
 | **Apache DataFusion** · Rust | `ORDER BY` on a SELECT alias sorted by the wrong column when the alias reused an input column name (follow-up: [#27814](https://github.com/apache/datafusion/issues/27814)) · [#27802](https://github.com/apache/datafusion/pull/27802) | 🟣 merged |
+
+<details>
+<summary>In review (2)</summary>
+
+| Project | What I fixed | Status |
+|---|---|---|
 | **Apache Airflow** · Python | N+1 queries for pending human-in-the-loop actions in the UI Dags endpoint → one eager-loaded query · [#76970](https://github.com/apache/airflow/pull/76970) | 🟡 in review |
 | **Apache Airflow** · Python | N+1 note loads when reloading task instances for API responses → one eager-loaded query · [#76572](https://github.com/apache/airflow/pull/76572) | 🟡 in review |
+
+</details>
 <!-- oss:end -->
 
 ### Projects
 
-Every number below links to the eval or benchmark it comes from.
+Every benchmark number below links to where it comes from.
 
 <table>
 <tr>
@@ -27,11 +35,11 @@ Every number below links to the eval or benchmark it comes from.
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/czhang06/learnio-v2/blob/main/BENCHMARKS.md"><img src="assets/learnio.svg" width="100%" alt="LearnIO: median latency 811 ms to 248 ms; 3.4x throughput on 500k questions"/></a></td>
-<td width="50%"><a href="https://github.com/czhang06/filing-alpha"><img src="assets/filing-alpha.svg" width="100%" alt="filing-alpha: 1,615 8-K filings; 14x event-day variance; sentiment did not predict direction"/></a></td>
+<td width="50%"><a href="https://github.com/czhang06/deep-space"><img src="assets/deep-space.svg" width="100%" alt="Deep Space: Windows tray app with a 3D ship that grows while you focus; sandboxed renderer, local-only data, verified auto-updates"/></a></td>
 </tr>
 </table>
 
-<sub>Also: <a href="https://github.com/czhang06/deep-space">Deep Space</a>, an Electron tray app with a sandboxed renderer, strict CSP and SHA-512-verified auto-updates · <a href="https://czhang06.github.io/propscout-demo/">PropScout live demo</a> (paper bets, updated every 30 minutes) · <a href="https://czhang06.github.io/reposcout/">RepoScout eval dashboard</a> · <a href="https://learnio-v2.vercel.app">LearnIO live demo</a></sub>
+<sub>Also: <a href="https://czhang06.github.io/propscout-demo/">PropScout live demo</a> (paper bets, updated every 30 minutes) · <a href="https://czhang06.github.io/reposcout/">RepoScout eval dashboard</a> · <a href="https://learnio-v2.vercel.app">LearnIO live demo</a></sub>
 
 <p>
 <a href="https://czhang06.github.io"><img src="https://img.shields.io/badge/website-czhang06.github.io-0b0f14?style=flat-square"/></a>

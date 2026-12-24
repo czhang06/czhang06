@@ -29,7 +29,7 @@
       },
       {
         "title": "Apache DataFusion",
-        "status": "IN REVIEW",
+        "status": "MERGED",
         "line": "Planner fix: ORDER BY on an alias sorted by the wrong column",
         "stats": [
           [
@@ -124,28 +124,23 @@
       ]
     },
     {
-      "slug": "filing-alpha",
-      "name": "filing-alpha",
+      "slug": "deep-space",
+      "name": "Deep Space",
       "stack": [
-        "Event study",
-        "Statistics"
+        "Electron",
+        "React",
+        "Three.js",
+        "TypeScript"
       ],
-      "blurb": "Do SEC 8-K filings move prices, and can text sentiment predict which way?",
-      "compare": {
-        "label": "Event-day return variance (earnings 8-Ks)",
-        "before": [
-          "normal day",
-          1
-        ],
-        "after": [
-          "filing day",
-          14
-        ],
-        "unit": "x"
-      },
+      "blurb": "Windows tray app: a 3D ship that grows while you focus",
+      "points": [
+        "Sandboxed renderer, strict CSP, opens no ports",
+        "Same seed + focus minutes always rebuild the same ship",
+        "Activity data stays on your PC, no analytics"
+      ],
       "metric": [
-        "1,615 filings",
-        "sentiment: no predictable direction, reported honestly"
+        "Auto-updates",
+        "from GitHub releases, SHA-512 verified"
       ]
     }
   ],
