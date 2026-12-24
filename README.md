@@ -2,7 +2,22 @@
 
 <img src="assets/stats.svg" width="100%" alt="GitHub stats, updated daily"/>
 
-<img src="assets/now.svg" width="100%" alt="Now building: PropScout (live paper-betting agent) and an Apache DataFusion planner fix (merged)"/>
+### Projects
+
+Every benchmark number below links to where it comes from.
+
+<table>
+<tr>
+<td width="50%"><a href="https://czhang06.github.io/reposcout/"><img src="assets/reposcout.svg" width="100%" alt="RepoScout: agent cites the right file in 95% of questions vs 82% for RAG; MRR@10 0.50 to 0.61"/></a></td>
+<td width="50%"><a href="https://czhang06.github.io/propscout-demo/#/models"><img src="assets/propscout.svg" width="100%" alt="PropScout: 80% intervals cover 79-80% of outcomes; beats baseline on 7 of 7 stats"/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/czhang06/learnio-v2/blob/main/BENCHMARKS.md"><img src="assets/learnio.svg" width="100%" alt="LearnIO: median latency 811 ms to 248 ms; 3.4x throughput on 500k questions"/></a></td>
+<td width="50%"><a href="https://github.com/czhang06/deep-space"><img src="assets/deep-space.svg" width="100%" alt="Deep Space: Windows tray app with a 3D ship that grows while you focus; sandboxed renderer, local-only data, verified auto-updates"/></a></td>
+</tr>
+</table>
+
+<sub>Also: <a href="https://czhang06.github.io/propscout-demo/">PropScout live demo</a> (paper bets, updated every 30 minutes) · <a href="https://czhang06.github.io/reposcout/">RepoScout eval dashboard</a> · <a href="https://learnio-v2.vercel.app">LearnIO live demo</a></sub>
 
 ### Open source
 
@@ -23,23 +38,6 @@ Pull requests I've opened on other people's projects. This list rebuilds itself 
 
 </details>
 <!-- oss:end -->
-
-### Projects
-
-Every benchmark number below links to where it comes from.
-
-<table>
-<tr>
-<td width="50%"><a href="https://czhang06.github.io/reposcout/"><img src="assets/reposcout.svg" width="100%" alt="RepoScout: agent cites the right file in 95% of questions vs 82% for RAG; MRR@10 0.50 to 0.61"/></a></td>
-<td width="50%"><a href="https://czhang06.github.io/propscout-demo/#/models"><img src="assets/propscout.svg" width="100%" alt="PropScout: 80% intervals cover 79-80% of outcomes; beats baseline on 7 of 7 stats"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/czhang06/learnio-v2/blob/main/BENCHMARKS.md"><img src="assets/learnio.svg" width="100%" alt="LearnIO: median latency 811 ms to 248 ms; 3.4x throughput on 500k questions"/></a></td>
-<td width="50%"><a href="https://github.com/czhang06/deep-space"><img src="assets/deep-space.svg" width="100%" alt="Deep Space: Windows tray app with a 3D ship that grows while you focus; sandboxed renderer, local-only data, verified auto-updates"/></a></td>
-</tr>
-</table>
-
-<sub>Also: <a href="https://czhang06.github.io/propscout-demo/">PropScout live demo</a> (paper bets, updated every 30 minutes) · <a href="https://czhang06.github.io/reposcout/">RepoScout eval dashboard</a> · <a href="https://learnio-v2.vercel.app">LearnIO live demo</a></sub>
 
 <p>
 <a href="https://czhang06.github.io"><img src="https://img.shields.io/badge/website-czhang06.github.io-0b0f14?style=flat-square"/></a>

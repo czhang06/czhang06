@@ -16,7 +16,7 @@ USER = "czhang06"
 
 BG, PANEL, BORDER = "#0b0f14", "#111821", "#223042"
 TEXT, MUTED, DIM = "#e6edf3", "#8b949e", "#4b5563"
-GREEN, AMBER, BLUE, RED, PURPLE = "#3fb950", "#e3b341", "#58a6ff", "#f778ba", "#a371f7"
+GREEN, AMBER, BLUE, RED = "#3fb950", "#e3b341", "#58a6ff", "#f778ba"
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace"
 LS15 = 'letter-spacing="1.5"'
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
@@ -89,7 +89,7 @@ def banner(d):
         ("$ cat focus.txt", GREEN),
         (d["tagline"], MUTED),
         ("$ ls ./now", GREEN),
-        ("   ".join(i["title"].split()[-1].lower() + "/" for i in d["now"]["items"]), BLUE),
+        ("   ".join(f"{name}/" for name in d["now"]), BLUE),
     ]
     body = [f'<rect x="1" y="1" width="{w - 2}" height="34" rx="12" fill="{PANEL}"/>',
             f'<rect x="1" y="22" width="{w - 2}" height="13" fill="{PANEL}"/>']
@@ -118,32 +118,6 @@ def stats(c):
         body.append(f'<g class="rise" style="animation-delay:{i * .15:.2f}s">'
                     f'{t(x, 52, v, 30, col, weight=700)}{t(x, 74, label, 11, MUTED, extra=LS15)}</g>')
     body.append(t(w - 14, h - 8, f"auto-updated {date.today():%Y-%m-%d}", 9, DIM, anchor="end"))
-    return svg(w, h, "\n".join(body))
-
-
-def now_card(d):
-    items = d["now"]["items"]
-    w, h = 900, 70 + 112 * len(items)
-    body = [t(28, 40, "> NOW BUILDING", 13, GREEN, extra='letter-spacing="2"'),
-            t(w - 28, 40, f"stats as of {d['now']['updated']}", 11, DIM, anchor="end")]
-    y = 64
-    for it in items:
-        live = it["status"] == "LIVE"
-        col = {"LIVE": GREEN, "MERGED": PURPLE}.get(it["status"], AMBER)
-        body.append(f'<rect x="20" y="{y}" width="{w - 40}" height="98" rx="8" fill="{PANEL}" stroke="{BORDER}"/>')
-        body.append(f'<circle class="{"dot" if live else ""}" cx="40" cy="{y + 24}" r="5" fill="{col}"/>')
-        body.append(t(54, y + 29, it["title"], 17, TEXT, "s", 700))
-        tw = 54 + len(it["title"]) * 9.6 + 14
-        body.append(f'<rect x="{tw}" y="{y + 14}" width="{len(it["status"]) * 7.6 + 14}" height="20" rx="10" '
-                    f'fill="none" stroke="{col}"/>')
-        body.append(t(tw + 7, y + 28, it["status"], 10, col, extra='letter-spacing="1"'))
-        body.append(t(54, y + 50, it["line"], 13, MUTED, "s"))
-        sx = 54
-        for v, label in it["stats"]:
-            body.append(t(sx, y + 80, v, 17, TEXT, weight=700))
-            body.append(t(sx + len(v) * 10.5 + 8, y + 80, label, 12, MUTED, "s"))
-            sx += len(v) * 10.5 + len(label) * 6.4 + 40
-        y += 112
     return svg(w, h, "\n".join(body))
 
 
@@ -249,7 +223,7 @@ def main():
     out = ROOT / "assets"
     out.mkdir(exist_ok=True)
     readme_oss(open_source(d))
-    files = {"banner.svg": banner(d), "stats.svg": stats(live_counts()), "now.svg": now_card(d)}
+    files = {"banner.svg": banner(d), "stats.svg": stats(live_counts())}
     for p in d["projects"]:
         files[f"{p['slug']}.svg"] = project_card(p)
     for name, s in files.items():

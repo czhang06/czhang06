@@ -1,49 +1,10 @@
 {
   "name": "Charles Zhang",
   "tagline": "CS + Statistics @ UBC · backend & data systems · I measure whether things work",
-  "now": {
-    "updated": "2026-11-28",
-    "items": [
-      {
-        "title": "PropScout",
-        "status": "LIVE",
-        "line": "Paper-betting agent placing Kelly-sized bets on NBA props every day",
-        "stats": [
-          [
-            "80.8k",
-            "prop lines logged"
-          ],
-          [
-            "147k",
-            "player-games"
-          ],
-          [
-            "10",
-            "paper bets so far"
-          ],
-          [
-            "~300",
-            "bets before I judge it"
-          ]
-        ]
-      },
-      {
-        "title": "Apache DataFusion",
-        "status": "MERGED",
-        "line": "Planner fix: ORDER BY on an alias sorted by the wrong column",
-        "stats": [
-          [
-            "+245",
-            "lines of Rust + tests"
-          ],
-          [
-            "1",
-            "follow-up bug filed"
-          ]
-        ]
-      }
-    ]
-  },
+  "now": [
+    "propscout",
+    "datafusion"
+  ],
   "projects": [
     {
       "slug": "reposcout",
