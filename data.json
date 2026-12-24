@@ -19,17 +19,17 @@
         "label": "Cites a file the real fix changed",
         "before": [
           "single-shot RAG",
-          82
+          79
         ],
         "after": [
           "agent",
-          95
+          90
         ],
         "unit": "%"
       },
       "metric": [
-        "MRR@10 0.50 → 0.61",
-        "hybrid search vs vector-only, 82 real bugs"
+        "MRR@10 0.53 → 0.59",
+        "hybrid search vs vector-only, 300 real bugs"
       ]
     },
     {

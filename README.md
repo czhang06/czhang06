@@ -8,7 +8,7 @@ Every benchmark number below links to where it comes from.
 
 <table>
 <tr>
-<td width="50%"><a href="https://czhang06.github.io/reposcout/"><img src="assets/reposcout.svg" width="100%" alt="RepoScout: agent cites the right file in 95% of questions vs 82% for RAG; MRR@10 0.50 to 0.61"/></a></td>
+<td width="50%"><a href="https://czhang06.github.io/reposcout/"><img src="assets/reposcout.svg" width="100%" alt="RepoScout: agent cites the right file in 90% of questions vs 79% for RAG; MRR@10 0.53 to 0.59"/></a></td>
 <td width="50%"><a href="https://czhang06.github.io/propscout-demo/#/models"><img src="assets/propscout.svg" width="100%" alt="PropScout: 80% intervals cover 79-80% of outcomes; beats baseline on 7 of 7 stats"/></a></td>
 </tr>
 <tr>
