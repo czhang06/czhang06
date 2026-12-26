@@ -29,10 +29,11 @@ Pull requests I've opened on other people's projects. This list rebuilds itself 
 | **Apache DataFusion** · Rust | `ORDER BY` on a SELECT alias sorted by the wrong column when the alias reused an input column name (follow-up: [#27814](https://github.com/apache/datafusion/issues/27814)) · [#27802](https://github.com/apache/datafusion/pull/27802) | 🟣 merged |
 
 <details>
-<summary>In review (2)</summary>
+<summary>In review (3)</summary>
 
 | Project | What I fixed | Status |
 |---|---|---|
+| **Apache DataFusion** | fix(sql): resolve names inside ORDER BY / DISTINCT ON aggregates and windows against the input · [#28762](https://github.com/apache/datafusion/pull/28762) | 🟡 in review |
 | **Apache Airflow** · Python | N+1 queries for pending human-in-the-loop actions in the UI Dags endpoint → one eager-loaded query · [#76970](https://github.com/apache/airflow/pull/76970) | 🟡 in review |
 | **Apache Airflow** · Python | N+1 note loads when reloading task instances for API responses → one eager-loaded query · [#76572](https://github.com/apache/airflow/pull/76572) | 🟡 in review |
 

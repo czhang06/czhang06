@@ -2,6 +2,16 @@
  {
   "repo": "apache/datafusion",
   "project": "Apache DataFusion",
+  "number": 28762,
+  "url": "https://github.com/apache/datafusion/pull/28762",
+  "status": "open",
+  "date": "2026-12-25",
+  "title": "fix(sql): resolve names inside ORDER BY / DISTINCT ON aggregates and windows against the input",
+  "lang": ""
+ },
+ {
+  "repo": "apache/datafusion",
+  "project": "Apache DataFusion",
   "number": 27802,
   "url": "https://github.com/apache/datafusion/pull/27802",
   "status": "merged",
