@@ -8,12 +8,12 @@ Every benchmark number below links to where it comes from.
 
 <table>
 <tr>
-<td width="50%"><a href="https://czhang06.github.io/reposcout/"><img src="assets/reposcout.svg?v=2" width="100%" alt="RepoScout: agent cites the right file in 90% of questions vs 79% for RAG; MRR@10 0.53 to 0.59"/></a></td>
-<td width="50%"><a href="https://czhang06.github.io/propscout-demo/#/models"><img src="assets/propscout.svg" width="100%" alt="PropScout: 80% intervals cover 79-80% of outcomes; beats baseline on 7 of 7 stats"/></a></td>
+<td width="50%"><a href="https://czhang06.github.io/reposcout/"><img src="assets/reposcout-card.svg" width="100%" alt="RepoScout: agent cites the right file in 90% of questions vs 79% for RAG; MRR@10 0.53 to 0.59"/></a></td>
+<td width="50%"><a href="https://czhang06.github.io/propscout-demo/#/models"><img src="assets/propscout-card.svg" width="100%" alt="PropScout: 80% intervals cover 79-80% of outcomes; beats baseline on 7 of 7 stats"/></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/czhang06/learnio-v2/blob/main/BENCHMARKS.md"><img src="assets/learnio.svg" width="100%" alt="LearnIO: median latency 811 ms to 248 ms; 3.4x throughput on 500k questions"/></a></td>
-<td width="50%"><a href="https://github.com/czhang06/deep-space"><img src="assets/deep-space.svg" width="100%" alt="Deep Space: Windows tray app with a 3D ship that grows while you focus; sandboxed renderer, local-only data, verified auto-updates"/></a></td>
+<td width="50%"><a href="https://github.com/czhang06/learnio-v2/blob/main/BENCHMARKS.md"><img src="assets/learnio-card.svg" width="100%" alt="LearnIO: median latency 811 ms to 248 ms; 3.4x throughput on 500k questions"/></a></td>
+<td width="50%"><a href="https://github.com/czhang06/deep-space"><img src="assets/deep-space-card.svg" width="100%" alt="Deep Space: Windows tray app with a 3D ship that grows while you focus; sandboxed renderer, local-only data, verified auto-updates"/></a></td>
 </tr>
 </table>
 

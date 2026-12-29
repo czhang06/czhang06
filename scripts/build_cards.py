@@ -225,7 +225,7 @@ def main():
     readme_oss(open_source(d))
     files = {"banner.svg": banner(d), "stats.svg": stats(live_counts())}
     for p in d["projects"]:
-        files[f"{p['slug']}.svg"] = project_card(p)
+        files[f"{p['slug']}-card.svg"] = project_card(p)
     for name, s in files.items():
         (out / name).write_text(s, encoding="utf-8")
     print("wrote", ", ".join(files))
