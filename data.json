@@ -14,7 +14,7 @@
         "RAG",
         "FastAPI"
       ],
-      "blurb": "Answers questions about large Python codebases with file:line citations",
+      "blurb": "Answers questions about large Python codebases, citing file:line",
       "compare": {
         "label": "Cites a file the real fix changed",
         "before": [
